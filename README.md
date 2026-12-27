@@ -9,7 +9,7 @@ Kurulum gerekmez. Windows 10 ya da 11 ve bilgisayarda Chrome ya da Edge gerekir.
 ## Nasıl kullanılır
 
 1. Programı boş bir klasöre koyun ve çift tıklayın. Sonuç dosyası da bu klasöre yazılır.
-2. IPR planlarını da istiyorsanız **Her hastanın onaylı planlarının PDF'lerini de indir ve IPR planlarını ekle** kutusunu işaretleyin.
+2. İki kutu işaretli gelir: **Her hastanın onaylı planlarının PDF'lerini de indir ve IPR planlarını ekle** ve **ClinCheck bağlantılarını da al ve Asistalign'a (sunucuya) yaz**. Yalnızca hasta listesini istiyorsanız PDF kutusunun, ClinCheck bağlantılarının alınmasını istemiyorsanız ikinci kutunun işaretini kaldırın.
 3. **Taramayı başlat**'a basın. Bir tarayıcı penceresi açılır; orada Invisalign hesabınıza **kendiniz** giriş yapın. (Şifrenizi programa kaydettiyseniz pencere açılmaz, giriş kendiliğinden yapılır; aşağıda.)
 4. Tarama bitene kadar o pencereyi kapatmayın. Programda kaçıncı hastada olduğu, geçen süre ve tahmini bitiş saati yazar.
 5. Bitince programın yanında `Asistalign-IDS-paket.zip` oluşur. Asistalign'da *Hasta dosyaları → İçe aktar* ile bu dosyayı **açmadan** seçin.
@@ -38,7 +38,7 @@ Asistalign'da klinik hesabınız varsa listeyi elle yüklemeniz gerekmez:
 2. Programda **Asistalign'a bağlan…** düğmesine basın, kodu yapıştırın, **Bağlan**'a basın. Şifre sorulmaz.
 3. Bundan sonra her tarama bitince güncel liste Asistalign'a kendiliğinden gider; sonuç pencerede yazar ("Asistalign'a gönderildi: … hasta, … yeni, … değişen").
 
-- **Giden:** hasta adı, Invisalign numarası, arşiv durumu, planların IPR bilgisi ve onay tarihi. **Gitmeyen:** PDF'ler, fotoğraflar, Invisalign kullanıcı adınız ve şifreniz.
+- **Giden:** hasta adı, Invisalign numarası, arşiv durumu, planların IPR bilgisi ve onay tarihi, hastanın ClinCheck bağlantısı (Invisalign'ın kendi adresi; açmak için Invisalign'a giriş gerekir). **Gitmeyen:** PDF'ler, fotoğraflar, Invisalign kullanıcı adınız ve şifreniz.
 - Planı henüz alınmamış hastalar varsa (PDF kutusu kapalıydı ya da tarama yarıda kaldı) hasta listesi yine tam gider; IPR planı yalnızca PDF'i alınan hastalarda gider. Pencere bunu yazar.
 - Gönderilemezse (internet yok, kod iptal edilmiş …) dosya yine yazılır; pencerede nedeni ve **Yeniden gönder** düğmesi çıkar, yeniden taramanız gerekmez.
 - Vazgeçmek için aynı pencerede **Bağlantıyı kaldır**'a basın. Kodu Asistalign'dan da iptal edebilirsiniz.
