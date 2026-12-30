@@ -10,6 +10,7 @@ Kurulum gerekmez. Windows 10 ya da 11 ve bilgisayarda Chrome ya da Edge gerekir.
 
 1. Programı boş bir klasöre koyun ve çift tıklayın. Sonuç dosyası da bu klasöre yazılır.
 2. İki kutu işaretli gelir: **Her hastanın onaylı planlarının PDF'lerini de indir ve IPR planlarını ekle** ve **ClinCheck bağlantılarını da al ve Asistalign'a (sunucuya) yaz**. Yalnızca hasta listesini istiyorsanız PDF kutusunun, ClinCheck bağlantılarının alınmasını istemiyorsanız ikinci kutunun işaretini kaldırın.
+   Dilerseniz **Dental Monitoring bağlantılarını da al** ve **Dentsoft bağlantılarını da al** kutularını da işaretleyin (aşağıda).
 3. **Taramayı başlat**'a basın. Bir tarayıcı penceresi açılır; orada Invisalign hesabınıza **kendiniz** giriş yapın. (Şifrenizi programa kaydettiyseniz pencere açılmaz, giriş kendiliğinden yapılır; aşağıda.)
 4. Tarama bitene kadar o pencereyi kapatmayın. Programda kaçıncı hastada olduğu, geçen süre ve tahmini bitiş saati yazar.
 5. Bitince programın yanında `Asistalign-IDS-paket.zip` oluşur. Asistalign'da *Hasta dosyaları → İçe aktar* ile bu dosyayı **açmadan** seçin.
@@ -18,6 +19,16 @@ Kurulum gerekmez. Windows 10 ya da 11 ve bilgisayarda Chrome ya da Edge gerekir.
 Yalnızca hasta listesi 1–2 dakika sürer. Planlarla birlikte süre, hasta ve plan sayısına bağlıdır; yüzlerce hastada bir saati bulabilir.
 
 ZIP'in içinde hasta listesi (Excel'de açılan `.csv` ile birlikte), okunan IPR planları ve inen PDF'ler vardır.
+
+## Dental Monitoring ve Dentsoft bağlantıları (isteğe bağlı)
+
+Program, hastalarınızın **Dental Monitoring** ve **Dentsoft** sayfalarının adreslerini de alabilir; Asistalign'da hasta seçilince **ClinCheck'i aç** düğmesinin yanında **Dental Monitoring** ve **Dentsoft** düğmeleri çıkar.
+
+- Her biri için pencerede bir kutu ve **Giriş…** düğmesi vardır. **Giriş…** ile o sitenin kullanıcı adını (Dentsoft'ta telefon numaranız) ve şifresini kaydederseniz girişi program yapar; kaydetmezseniz taramada tarayıcı açılır, girişi siz yaparsınız.
+- Bilgisayarda **PortalAlign** kuruluysa ve o site için giriş kaydettiyseniz giriş penceresinde **PortalAlign'daki girişi kullan** düğmesi çıkar; basınca aynı giriş buraya alınır.
+- Hastalar Invisalign listesiyle **adla** eşlenir. Aynı adı taşıyan iki hasta varsa ya da ad iki yerde farklı yazılmışsa o hastanın bağlantısı alınmaz; Asistalign'da **Bağlantı ekle** ile adresi elle yapıştırabilirsiniz.
+- Bu sitelerden yalnızca hasta adı ve sayfa adresi okunur; eşleşmeyen hastalar hiçbir yere yazılmaz. Dentsoft'taki TC kimlik no, telefon ve öbür bilgiler alınmaz.
+- Bağlantılar şifre taşımaz: açmak için o tarayıcıda o siteye giriş yapılmış olmalıdır.
 
 ## Şifreyi kaydetme ve otomatik güncelleme (isteğe bağlı)
 
@@ -38,7 +49,7 @@ Asistalign'da klinik hesabınız varsa listeyi elle yüklemeniz gerekmez:
 2. Programda **Asistalign'a bağlan…** düğmesine basın, kodu yapıştırın, **Bağlan**'a basın. Şifre sorulmaz.
 3. Bundan sonra her tarama bitince güncel liste Asistalign'a kendiliğinden gider; sonuç pencerede yazar ("Asistalign'a gönderildi: … hasta, … yeni, … değişen").
 
-- **Giden:** hasta adı, Invisalign numarası, arşiv durumu, planların IPR bilgisi ve onay tarihi, hastanın ClinCheck bağlantısı (Invisalign'ın kendi adresi; açmak için Invisalign'a giriş gerekir). **Gitmeyen:** PDF'ler, fotoğraflar, Invisalign kullanıcı adınız ve şifreniz.
+- **Giden:** hasta adı, Invisalign numarası, arşiv durumu, planların IPR bilgisi ve onay tarihi, hastanın ClinCheck bağlantısı (Invisalign'ın kendi adresi; açmak için Invisalign'a giriş gerekir) ve aldıysanız Dental Monitoring ve Dentsoft sayfa adresleri. **Gitmeyen:** PDF'ler, fotoğraflar, Invisalign, Dental Monitoring ve Dentsoft kullanıcı adlarınız ve şifreleriniz.
 - Planı henüz alınmamış hastalar varsa (PDF kutusu kapalıydı ya da tarama yarıda kaldı) hasta listesi yine tam gider; IPR planı yalnızca PDF'i alınan hastalarda gider. Pencere bunu yazar.
 - Gönderilemezse (internet yok, kod iptal edilmiş …) dosya yine yazılır; pencerede nedeni ve **Yeniden gönder** düğmesi çıkar, yeniden taramanız gerekmez.
 - Vazgeçmek için aynı pencerede **Bağlantıyı kaldır**'a basın. Kodu Asistalign'dan da iptal edebilirsiniz.
