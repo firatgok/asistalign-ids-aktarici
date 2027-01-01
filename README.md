@@ -32,6 +32,8 @@ Program, hastalarınızın **Dental Monitoring** ve **Dentsoft** sayfalarının 
 
 ## Şifreyi kaydetme ve otomatik güncelleme (isteğe bağlı)
 
+Giriş pencerelerinde (Invisalign, Dental Monitoring, Dentsoft) **Kaydet**'e bastığınızda program bu bilgilerle bir kez giriş yapıp doğrular; bu arka planda olur, tarayıcı penceresi açılmaz. Giriş yapılamazsa şifre kaydedilmez ve "Şifre yanlış" yazar; yapılırsa "Giriş yapıldı" yazar.
+
 **Invisalign girişi…** düğmesinde Invisalign kullanıcı adınızı ve şifrenizi kaydederseniz **Taramayı başlat**'a bastığınızda girişi program yapar; tarayıcı penceresi açılmaz, tarama arka planda ilerler ve programın penceresinden izlenir.
 
 Aynı pencerede **Ayrıca her gün şu saatte kendiliğinden güncelle** kutusunu işaretlerseniz program her gün o saatte kendiliğinden çalışır, yeni hastaları ve yeni planları alır. Bilgisayar açık, Windows oturumunuz açılmış olmalıdır.
